@@ -5,15 +5,22 @@ A simple RESTful backend for a news portal where users can register, login, and 
 Features
 
 User registration and login (JWT authentication)
+
 Create, read, update, delete news articles
+
 Protected routes for actions that require authentication
+
 Input validation and basic error handling
 
 
 Tech stack
 
 Node.js
+
 Express
+
 MongoDB (Mongoose)
+
 JSON Web Tokens (JWT)
+
 bcrypt for password hashing
